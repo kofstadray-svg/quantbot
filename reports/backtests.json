@@ -1,0 +1,629 @@
+{
+  "results.json": {
+    "first_common_ready": "2025-09-02",
+    "source": "Massive split-adjusted daily bars",
+    "start": "2021-12-20",
+    "end": "2026-12-17",
+    "universe": [
+      "ABT",
+      "AIRO",
+      "AKAM",
+      "ALNY",
+      "ANRO",
+      "ANT",
+      "APLD",
+      "ARQQ",
+      "ARWR",
+      "ASTS",
+      "AUR",
+      "BTDR",
+      "CHKP",
+      "CIFR",
+      "CLSK",
+      "CORZ",
+      "CRWD",
+      "CRWV",
+      "CSCO",
+      "DOCN",
+      "FFIV",
+      "FIG",
+      "FSLY",
+      "FTNT",
+      "FUTU",
+      "GDDY",
+      "GEN",
+      "GENB",
+      "GOOGL",
+      "GTLB",
+      "HUT",
+      "INDI",
+      "INFQ",
+      "INTC",
+      "IONQ",
+      "IOT",
+      "IREN",
+      "JACK",
+      "KSPI",
+      "MARA",
+      "MDB",
+      "MGNI",
+      "MSFT",
+      "MSTR",
+      "NET",
+      "NMAX",
+      "NOK",
+      "NTAP",
+      "NTNX",
+      "NTSK",
+      "NVDA",
+      "NVTS",
+      "OKTA",
+      "OPEN",
+      "ORCL",
+      "PANW",
+      "PAYP",
+      "PLTR",
+      "PUMP",
+      "QBTS",
+      "QUBT",
+      "RBRK",
+      "RGTI",
+      "RIOT",
+      "SAIL",
+      "SGMT",
+      "SHAZ",
+      "SMCI",
+      "SNPS",
+      "SOFI",
+      "SPCX",
+      "SPY",
+      "SRAD",
+      "TSLA",
+      "TTD",
+      "TWLO",
+      "VELO",
+      "VRSN",
+      "WOLF",
+      "WVE",
+      "WYFI",
+      "XYZ",
+      "ZS"
+    ],
+    "identity_cutoffs": {
+      "FIG": "2025-07-31",
+      "WOLF": "2025-09-29",
+      "SPCX": "2026-06-12"
+    },
+    "starting_cash_per_worker": 3000,
+    "results": {
+      "five_year": {
+        "10": {
+          "Monthly Momentum": {
+            "ending": 5687.77,
+            "return_pct": 89.59,
+            "max_drawdown_pct": 21.48,
+            "first_fill": "2025-09-02",
+            "buys": 100,
+            "sells": 125,
+            "profitable_sell_pct": 76,
+            "stop_exits": 0,
+            "blocked_coverage_sessions": 927
+          },
+          "Five-Stock Breakout": {
+            "ending": 6044.75,
+            "return_pct": 101.49,
+            "max_drawdown_pct": 29.94,
+            "first_fill": "2025-09-02",
+            "buys": 32,
+            "sells": 27,
+            "profitable_sell_pct": 55.56,
+            "stop_exits": 0,
+            "blocked_coverage_sessions": 927
+          },
+          "SPY buy-and-hold": {
+            "ending": 4585.23,
+            "return_pct": 52.84,
+            "max_drawdown_pct": 23.17,
+            "buys": 1,
+            "sells": 0
+          }
+        },
+        "25": {
+          "Monthly Momentum": {
+            "ending": 5645.5,
+            "return_pct": 88.18,
+            "max_drawdown_pct": 21.57,
+            "first_fill": "2025-09-02",
+            "buys": 100,
+            "sells": 125,
+            "profitable_sell_pct": 76,
+            "stop_exits": 0,
+            "blocked_coverage_sessions": 927
+          },
+          "Five-Stock Breakout": {
+            "ending": 6000.58,
+            "return_pct": 100.02,
+            "max_drawdown_pct": 30.06,
+            "first_fill": "2025-09-02",
+            "buys": 32,
+            "sells": 27,
+            "profitable_sell_pct": 55.56,
+            "stop_exits": 0,
+            "blocked_coverage_sessions": 927
+          },
+          "SPY buy-and-hold": {
+            "ending": 4581.14,
+            "return_pct": 52.7,
+            "max_drawdown_pct": 23.2,
+            "buys": 1,
+            "sells": 0
+          }
+        }
+      },
+      "common_ready": {
+        "10": {
+          "Monthly Momentum": {
+            "ending": 5687.77,
+            "return_pct": 89.59,
+            "max_drawdown_pct": 21.48,
+            "first_fill": "2025-09-02",
+            "buys": 100,
+            "sells": 125,
+            "profitable_sell_pct": 76,
+            "stop_exits": 0,
+            "blocked_coverage_sessions": 0
+          },
+          "Five-Stock Breakout": {
+            "ending": 6044.75,
+            "return_pct": 101.49,
+            "max_drawdown_pct": 29.94,
+            "first_fill": "2025-09-02",
+            "buys": 32,
+            "sells": 27,
+            "profitable_sell_pct": 55.56,
+            "stop_exits": 0,
+            "blocked_coverage_sessions": 0
+          },
+          "SPY buy-and-hold": {
+            "ending": 3324.01,
+            "return_pct": 10.8,
+            "max_drawdown_pct": 10.16,
+            "buys": 1,
+            "sells": 0
+          }
+        },
+        "25": {
+          "Monthly Momentum": {
+            "ending": 5645.5,
+            "return_pct": 88.18,
+            "max_drawdown_pct": 21.57,
+            "first_fill": "2025-09-02",
+            "buys": 100,
+            "sells": 125,
+            "profitable_sell_pct": 76,
+            "stop_exits": 0,
+            "blocked_coverage_sessions": 0
+          },
+          "Five-Stock Breakout": {
+            "ending": 6000.58,
+            "return_pct": 100.02,
+            "max_drawdown_pct": 30.06,
+            "first_fill": "2025-09-02",
+            "buys": 32,
+            "sells": 27,
+            "profitable_sell_pct": 55.56,
+            "stop_exits": 0,
+            "blocked_coverage_sessions": 0
+          },
+          "SPY buy-and-hold": {
+            "ending": 3320.18,
+            "return_pct": 10.67,
+            "max_drawdown_pct": 10.17,
+            "buys": 1,
+            "sells": 0
+          }
+        }
+      },
+      "trailing_year": {
+        "10": {
+          "Monthly Momentum": {
+            "ending": 4305.01,
+            "return_pct": 43.5,
+            "max_drawdown_pct": 17.38,
+            "first_fill": "2026-01-02",
+            "buys": 74,
+            "sells": 85,
+            "profitable_sell_pct": 69.41,
+            "stop_exits": 0,
+            "blocked_coverage_sessions": 0
+          },
+          "Five-Stock Breakout": {
+            "ending": 4877.42,
+            "return_pct": 62.58,
+            "max_drawdown_pct": 19,
+            "first_fill": "2025-12-17",
+            "buys": 28,
+            "sells": 23,
+            "profitable_sell_pct": 39.13,
+            "stop_exits": 0,
+            "blocked_coverage_sessions": 0
+          },
+          "SPY buy-and-hold": {
+            "ending": 3154.28,
+            "return_pct": 5.14,
+            "max_drawdown_pct": 10.67,
+            "buys": 1,
+            "sells": 0
+          }
+        },
+        "25": {
+          "Monthly Momentum": {
+            "ending": 4275.12,
+            "return_pct": 42.5,
+            "max_drawdown_pct": 17.56,
+            "first_fill": "2026-01-02",
+            "buys": 74,
+            "sells": 85,
+            "profitable_sell_pct": 69.41,
+            "stop_exits": 0,
+            "blocked_coverage_sessions": 0
+          },
+          "Five-Stock Breakout": {
+            "ending": 4840.9,
+            "return_pct": 61.36,
+            "max_drawdown_pct": 19.33,
+            "first_fill": "2025-12-17",
+            "buys": 28,
+            "sells": 23,
+            "profitable_sell_pct": 39.13,
+            "stop_exits": 0,
+            "blocked_coverage_sessions": 0
+          },
+          "SPY buy-and-hold": {
+            "ending": 3150.2,
+            "return_pct": 5.01,
+            "max_drawdown_pct": 10.68,
+            "buys": 1,
+            "sells": 0
+          }
+        }
+      }
+    },
+    "assumptions": "Current frozen Moomoo All, no historical Morning Five archive. Next-day daily open proxy (not scheduled intraday execution); OHLC stop and gap proxy; whole shares; no dividends, no extra reinvestment rule, no ownership contention; adjusted bar prices for modeling. Previous-close signals only, $3000 per worker, 10 and 25 bps price-proportional costs, paper fee buffer in available capital. No broker calls."
+  },
+  "results_reinvested.json": {
+    "assumptions": "Same Massive history, dates, signals and execution approximations as fixed cap. Positive cumulative realized P&L after modeled costs raises entry caps by gain divided by 15/5/83 respectively. No unrealized gains; no extra funding; no broker.",
+    "results": {
+      "five_year": {
+        "10": {
+          "Monthly Momentum": {
+            "fixed": {
+              "ending": 5687.77,
+              "return_pct": 89.59,
+              "max_drawdown_pct": 21.48,
+              "realized_pnl": 2401.13,
+              "first_fill": "2025-09-02",
+              "buys": 100,
+              "sells": 125,
+              "profitable_sell_pct": 76,
+              "stop_exits": 0,
+              "blocked_coverage_sessions": 927
+            },
+            "reinvested": {
+              "ending": 5714.52,
+              "return_pct": 90.48,
+              "max_drawdown_pct": 25.29,
+              "realized_pnl": 2076.31,
+              "first_fill": "2025-09-02",
+              "buys": 113,
+              "sells": 123,
+              "profitable_sell_pct": 74.8,
+              "stop_exits": 0,
+              "blocked_coverage_sessions": 927
+            }
+          },
+          "Five-Stock Breakout": {
+            "fixed": {
+              "ending": 6044.75,
+              "return_pct": 101.49,
+              "max_drawdown_pct": 29.94,
+              "realized_pnl": 2597,
+              "first_fill": "2025-09-02",
+              "buys": 32,
+              "sells": 27,
+              "profitable_sell_pct": 55.56,
+              "stop_exits": 0,
+              "blocked_coverage_sessions": 927
+            },
+            "reinvested": {
+              "ending": 7006.71,
+              "return_pct": 133.56,
+              "max_drawdown_pct": 30.16,
+              "realized_pnl": 2993.42,
+              "first_fill": "2025-09-02",
+              "buys": 32,
+              "sells": 27,
+              "profitable_sell_pct": 55.56,
+              "stop_exits": 0,
+              "blocked_coverage_sessions": 927
+            }
+          }
+        },
+        "25": {
+          "Monthly Momentum": {
+            "fixed": {
+              "ending": 5645.5,
+              "return_pct": 88.18,
+              "max_drawdown_pct": 21.57,
+              "realized_pnl": 2361.37,
+              "first_fill": "2025-09-02",
+              "buys": 100,
+              "sells": 125,
+              "profitable_sell_pct": 76,
+              "stop_exits": 0,
+              "blocked_coverage_sessions": 927
+            },
+            "reinvested": {
+              "ending": 5664.13,
+              "return_pct": 88.8,
+              "max_drawdown_pct": 25.38,
+              "realized_pnl": 2031.39,
+              "first_fill": "2025-09-02",
+              "buys": 113,
+              "sells": 122,
+              "profitable_sell_pct": 74.59,
+              "stop_exits": 0,
+              "blocked_coverage_sessions": 927
+            }
+          },
+          "Five-Stock Breakout": {
+            "fixed": {
+              "ending": 6000.58,
+              "return_pct": 100.02,
+              "max_drawdown_pct": 30.06,
+              "realized_pnl": 2556.05,
+              "first_fill": "2025-09-02",
+              "buys": 32,
+              "sells": 27,
+              "profitable_sell_pct": 55.56,
+              "stop_exits": 0,
+              "blocked_coverage_sessions": 927
+            },
+            "reinvested": {
+              "ending": 6897.39,
+              "return_pct": 129.91,
+              "max_drawdown_pct": 30.29,
+              "realized_pnl": 2897.2,
+              "first_fill": "2025-09-02",
+              "buys": 32,
+              "sells": 27,
+              "profitable_sell_pct": 55.56,
+              "stop_exits": 0,
+              "blocked_coverage_sessions": 927
+            }
+          }
+        }
+      },
+      "common_ready": {
+        "10": {
+          "Monthly Momentum": {
+            "fixed": {
+              "ending": 5687.77,
+              "return_pct": 89.59,
+              "max_drawdown_pct": 21.48,
+              "realized_pnl": 2401.13,
+              "first_fill": "2025-09-02",
+              "buys": 100,
+              "sells": 125,
+              "profitable_sell_pct": 76,
+              "stop_exits": 0,
+              "blocked_coverage_sessions": 0
+            },
+            "reinvested": {
+              "ending": 5714.52,
+              "return_pct": 90.48,
+              "max_drawdown_pct": 25.29,
+              "realized_pnl": 2076.31,
+              "first_fill": "2025-09-02",
+              "buys": 113,
+              "sells": 123,
+              "profitable_sell_pct": 74.8,
+              "stop_exits": 0,
+              "blocked_coverage_sessions": 0
+            }
+          },
+          "Five-Stock Breakout": {
+            "fixed": {
+              "ending": 6044.75,
+              "return_pct": 101.49,
+              "max_drawdown_pct": 29.94,
+              "realized_pnl": 2597,
+              "first_fill": "2025-09-02",
+              "buys": 32,
+              "sells": 27,
+              "profitable_sell_pct": 55.56,
+              "stop_exits": 0,
+              "blocked_coverage_sessions": 0
+            },
+            "reinvested": {
+              "ending": 7006.71,
+              "return_pct": 133.56,
+              "max_drawdown_pct": 30.16,
+              "realized_pnl": 2993.42,
+              "first_fill": "2025-09-02",
+              "buys": 32,
+              "sells": 27,
+              "profitable_sell_pct": 55.56,
+              "stop_exits": 0,
+              "blocked_coverage_sessions": 0
+            }
+          }
+        },
+        "25": {
+          "Monthly Momentum": {
+            "fixed": {
+              "ending": 5645.5,
+              "return_pct": 88.18,
+              "max_drawdown_pct": 21.57,
+              "realized_pnl": 2361.37,
+              "first_fill": "2025-09-02",
+              "buys": 100,
+              "sells": 125,
+              "profitable_sell_pct": 76,
+              "stop_exits": 0,
+              "blocked_coverage_sessions": 0
+            },
+            "reinvested": {
+              "ending": 5664.13,
+              "return_pct": 88.8,
+              "max_drawdown_pct": 25.38,
+              "realized_pnl": 2031.39,
+              "first_fill": "2025-09-02",
+              "buys": 113,
+              "sells": 122,
+              "profitable_sell_pct": 74.59,
+              "stop_exits": 0,
+              "blocked_coverage_sessions": 0
+            }
+          },
+          "Five-Stock Breakout": {
+            "fixed": {
+              "ending": 6000.58,
+              "return_pct": 100.02,
+              "max_drawdown_pct": 30.06,
+              "realized_pnl": 2556.05,
+              "first_fill": "2025-09-02",
+              "buys": 32,
+              "sells": 27,
+              "profitable_sell_pct": 55.56,
+              "stop_exits": 0,
+              "blocked_coverage_sessions": 0
+            },
+            "reinvested": {
+              "ending": 6897.39,
+              "return_pct": 129.91,
+              "max_drawdown_pct": 30.29,
+              "realized_pnl": 2897.2,
+              "first_fill": "2025-09-02",
+              "buys": 32,
+              "sells": 27,
+              "profitable_sell_pct": 55.56,
+              "stop_exits": 0,
+              "blocked_coverage_sessions": 0
+            }
+          }
+        }
+      },
+      "trailing_year": {
+        "10": {
+          "Monthly Momentum": {
+            "fixed": {
+              "ending": 4305.01,
+              "return_pct": 43.5,
+              "max_drawdown_pct": 17.38,
+              "realized_pnl": 1018.38,
+              "first_fill": "2026-01-02",
+              "buys": 74,
+              "sells": 85,
+              "profitable_sell_pct": 69.41,
+              "stop_exits": 0,
+              "blocked_coverage_sessions": 0
+            },
+            "reinvested": {
+              "ending": 4213.17,
+              "return_pct": 40.44,
+              "max_drawdown_pct": 20.3,
+              "realized_pnl": 824.66,
+              "first_fill": "2026-01-02",
+              "buys": 77,
+              "sells": 82,
+              "profitable_sell_pct": 68.29,
+              "stop_exits": 0,
+              "blocked_coverage_sessions": 0
+            }
+          },
+          "Five-Stock Breakout": {
+            "fixed": {
+              "ending": 4877.42,
+              "return_pct": 62.58,
+              "max_drawdown_pct": 19,
+              "realized_pnl": 1429.68,
+              "first_fill": "2025-12-17",
+              "buys": 28,
+              "sells": 23,
+              "profitable_sell_pct": 39.13,
+              "stop_exits": 0,
+              "blocked_coverage_sessions": 0
+            },
+            "reinvested": {
+              "ending": 5113.44,
+              "return_pct": 70.45,
+              "max_drawdown_pct": 19,
+              "realized_pnl": 1377.88,
+              "first_fill": "2025-12-17",
+              "buys": 28,
+              "sells": 23,
+              "profitable_sell_pct": 39.13,
+              "stop_exits": 0,
+              "blocked_coverage_sessions": 0
+            }
+          }
+        },
+        "25": {
+          "Monthly Momentum": {
+            "fixed": {
+              "ending": 4275.12,
+              "return_pct": 42.5,
+              "max_drawdown_pct": 17.56,
+              "realized_pnl": 990.99,
+              "first_fill": "2026-01-02",
+              "buys": 74,
+              "sells": 85,
+              "profitable_sell_pct": 69.41,
+              "stop_exits": 0,
+              "blocked_coverage_sessions": 0
+            },
+            "reinvested": {
+              "ending": 4178.85,
+              "return_pct": 39.29,
+              "max_drawdown_pct": 20.42,
+              "realized_pnl": 794,
+              "first_fill": "2026-01-02",
+              "buys": 78,
+              "sells": 82,
+              "profitable_sell_pct": 67.07,
+              "stop_exits": 0,
+              "blocked_coverage_sessions": 0
+            }
+          },
+          "Five-Stock Breakout": {
+            "fixed": {
+              "ending": 4840.9,
+              "return_pct": 61.36,
+              "max_drawdown_pct": 19.33,
+              "realized_pnl": 1396.37,
+              "first_fill": "2025-12-17",
+              "buys": 28,
+              "sells": 23,
+              "profitable_sell_pct": 39.13,
+              "stop_exits": 0,
+              "blocked_coverage_sessions": 0
+            },
+            "reinvested": {
+              "ending": 5059.83,
+              "return_pct": 68.66,
+              "max_drawdown_pct": 19.33,
+              "realized_pnl": 1329.22,
+              "first_fill": "2025-12-17",
+              "buys": 28,
+              "sells": 23,
+              "profitable_sell_pct": 39.13,
+              "stop_exits": 0,
+              "blocked_coverage_sessions": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}
