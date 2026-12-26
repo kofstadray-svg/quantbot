@@ -1,0 +1,23 @@
+{
+  "published_on": "2026-12-23",
+  "live_trading": "DISABLED",
+  "feed": "SANITIZED_SAVED_SNAPSHOT",
+  "workers": [
+    {
+      "name": "Monthly Momentum",
+      "mode": "PAPER TEST ONLY",
+      "status": "RESET_FROM_VERIFIED_SIMULATE",
+      "as_of": "2026-12-16T11:43:56.937846+00:00",
+      "pending": 0,
+      "review": "Old reset snapshot; does not establish current readiness. Next rebalance requires fresh official targets."
+    },
+    {
+      "name": "Five-Stock Breakout",
+      "mode": "PAPER TEST ONLY",
+      "status": "NO_ACTION",
+      "as_of": "2026-12-22T15:46:46.731137+00:00",
+      "pending": 0,
+      "review": "Saved report only. Current process, broker connection and holdings were not certified by this release."
+    }
+  ]
+}

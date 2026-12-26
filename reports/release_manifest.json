@@ -1,0 +1,25 @@
+{
+  "source_snapshot_date": "2026-12-23",
+  "changes": [
+    "Shared broker helpers extracted; unrelated strategies excluded",
+    "Worker imports point to focused shared helpers",
+    "Personal account suffix removed; local simulator hash binding mandatory",
+    "Historical client reduced to required read-only functions",
+    "Static sanitized dashboard and documentation added"
+  ],
+  "validation": {
+    "unit_tests": 9,
+    "passed": 9,
+    "broker_end_to_end": "NOT_RUN",
+    "backtest_rerun": "NOT_RUN",
+    "walk_forward": "NOT_ESTABLISHED",
+    "dashboard_visual_browser": "NOT_RUN: browser unavailable",
+    "dashboard_javascript_filters": "PASS: JSON loading, worker selection, window and cost selection",
+    "credential_scan": "PASS: allowlist and pattern checks of new release only; Git history not audited"
+  },
+  "retrieved_source_text_hashes": {
+    "bot/monthly_momentum_paper_worker.py": "fe3c96f9785c500715da1dd9bd1ea964bbcae57e23491ff015eb0210cb9bbc66",
+    "bot/monthly_momentum_signal_worker.py": "f99e944cb5f40a2fcf110920b0a8d0aed52470507b2ff5866addea9c05c47b7a",
+    "bot/five_stock_breakout_paper_worker.py": "343203271d04e0a16b88f641dad10c2672d80a7e23e07875ff46b868b66b4d14"
+  }
+}
